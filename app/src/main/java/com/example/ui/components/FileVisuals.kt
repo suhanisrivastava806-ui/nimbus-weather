@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.InsertDriveFile
 import androidx.compose.material.icons.rounded.Android
 import androidx.compose.material.icons.rounded.AudioFile
 import androidx.compose.material.icons.rounded.Code
@@ -13,7 +14,6 @@ import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.Folder
 import androidx.compose.material.icons.rounded.FolderZip
 import androidx.compose.material.icons.rounded.Image
-import androidx.compose.material.icons.rounded.InsertDriveFile
 import androidx.compose.material.icons.rounded.PictureAsPdf
 import androidx.compose.material.icons.rounded.VideoFile
 import androidx.compose.material3.Icon
@@ -80,7 +80,7 @@ fun fileItemVisuals(item: FileItem): Pair<ImageVector, Color> {
     item.category == FileCategory.DOCUMENTS -> Icons.Rounded.Description to CategoryDocsColor
     item.category == FileCategory.ARCHIVES -> Icons.Rounded.FolderZip to CategoryArchivesColor
     item.category == FileCategory.APKS -> Icons.Rounded.Android to CategoryApksColor
-    else -> Icons.Rounded.InsertDriveFile to Color(0xFF64748B)
+    else -> Icons.AutoMirrored.Rounded.InsertDriveFile to Color(0xFF64748B)
   }
 }
 
