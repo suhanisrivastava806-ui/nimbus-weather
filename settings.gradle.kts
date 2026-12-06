@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Nimbus"
+rootProject.name = "Priyansh File Manager"
 
 include(":app")

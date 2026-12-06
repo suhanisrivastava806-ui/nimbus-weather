@@ -1,6 +1,6 @@
 {
-  "name": "Nimbus",
-  "description": "Live weather app with a 14-day forecast, low-data caching mode, and humidity, wind speed, UV index, and atmospheric pressure details.",
+  "name": "Priyansh File Manager",
+  "description": "100% offline Android file manager that browses, searches, previews, and organizes all real files on your device with zero mobile data or sample data.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -1,10 +1,19 @@
 <resources>
-    <string name="app_name">Nimbus</string>
-    <string name="cd_search_city">Search city</string>
-    <string name="cd_use_current_location">Use current location</string>
-    <string name="cd_refresh_weather">Refresh weather</string>
-    <string name="cd_settings">Data saver and units settings</string>
-    <string name="cd_weather_icon">Weather condition icon</string>
+    <string name="app_name">Priyansh File Manager</string>
+    <string name="cd_search_files">Search files</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_navigate_up">Navigate up</string>
+    <string name="cd_sort_options">Sort options</string>
+    <string name="cd_toggle_view">Toggle list or grid view</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_new_folder">Create new folder</string>
+    <string name="cd_refresh">Refresh storage</string>
     <string name="cd_close">Close</string>
-    <string name="cd_delete_city">Remove saved city</string>
+    <string name="cd_file_icon">File type icon</string>
+    <string name="cd_folder_icon">Folder icon</string>
+    <string name="cd_open_external">Open in another app</string>
+    <string name="cd_share_file">Share file</string>
+    <string name="cd_file_info">File properties</string>
+    <string name="cd_paste_here">Paste here</string>
+    <string name="cd_cancel_clipboard">Cancel clipboard action</string>
 </resources>
