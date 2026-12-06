@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Nimbus</string>
+    <string name="cd_search_city">Search city</string>
+    <string name="cd_use_current_location">Use current location</string>
+    <string name="cd_refresh_weather">Refresh weather</string>
+    <string name="cd_settings">Data saver and units settings</string>
+    <string name="cd_weather_icon">Weather condition icon</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_delete_city">Remove saved city</string>
+</resources>

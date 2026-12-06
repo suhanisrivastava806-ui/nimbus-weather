@@ -1,0 +1,6 @@
+{
+  "name": "Nimbus",
+  "description": "Live weather app with a 14-day forecast, low-data caching mode, and humidity, wind speed, UV index, and atmospheric pressure details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
